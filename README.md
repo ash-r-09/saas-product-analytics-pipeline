@@ -12,3 +12,4 @@
 * The ydata-profiling report is in the html file report  
 * Note that the Jupyter notebook containing the exact code accessing my Supabase code is not given
 
+# saas-product-analytics-pipeline
